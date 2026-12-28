@@ -1,4 +1,5 @@
 # Start here: M3 and MOP in one page (owner, 2026-12-20)
+
 <!-- MOP-SIMPLE-CORE-PREAMBLE-2026-12-20-1 -->
 <!-- MOP-ONE-SCOPE-PER-LLM-PASS-2026-12-20-1 -->
 <!-- MOP-STUB-LOG-FILL-2026-12-20-1 -->
@@ -40,7 +41,9 @@ never rebase or force-push the default branch; licensing is the owner's call. Po
 not evidence that any code here has been processed or verified.
 
 ## Fix bugs from the log (owner, 2026-12-25)
+
 <!-- MOP-LOG-FIRST-FIX-2026-12-25-1 -->
+
 Bugs are fixed with the same drill-down logging that scaffolds new code. Reproduce the failure
 (red) on the pinned revision in a scratch copy. Add test-only debug probes, log lines at the failing
 unit's boundaries: entry, exit, each branch, each input and output, each dependency call. Rerun
@@ -99,7 +102,6 @@ Dev server may already run on :3000. Check first. Leave it up.
 - `prebuild` fetches GitHub stats and syncs the landing schema and working
   groups. Cold build needs network, takes minutes.
 
-
 ## Superset merge and history-audit rule (2026-11-18)
 
 Read [.github/MERGE_RULE.md](.github/MERGE_RULE.md) before changing an existing implementation or integrating any branch or PR.
@@ -108,9 +110,11 @@ Audit all reachable history back to every root, all branches/tags and all PR sta
 Record actual UTC coverage and remaining work in [.github/HISTORY_AUDIT.tsv](.github/HISTORY_AUDIT.tsv); policy installation is not a completed source-history audit.
 Prefer verified Apache-2.0 sources and independent implementations while preserving all existing third-party rights; LLM rewriting does not remove license obligations.
 Detailed private recipe/proof records remain in canonical Synexia; the compact local policy and checkpoint make the rule discoverable here.
+
 <!-- MERGE-SUPERSET-HISTORY-20261118-2 -->
 
 <!-- m3scale-mop-lock:begin -->
+
 ## M3Scale protocol for Machine-Oriented Programming
 
 M3Scale is the scaffolding protocol for Machine-Oriented Programming. FLLDCIM is how the machine moves through it. Apply this protocol to source transformations in this repository.
@@ -121,6 +125,7 @@ M3Scale is the scaffolding protocol for Machine-Oriented Programming. FLLDCIM is
 4. Before accepting the combined edits, check each consumer assumption against its provider’s declared guarantees. Bind the combined verification result to the exact source revisions and dependency context. Hold changes with stale or incomplete evidence. Use the repository’s existing review and verification gates for publication.
 
 Policy ID `SYNEXIA-MOP-SDK-CORE-INVARIANTS-1`. Canonical clause SHA-256 `9e649643fd9672b47f0536c4df4394f7bf4b25cce39c4513ae2f439527e80a73` at Synexia revision `43223a4d8673a6c9325de94c28685ee19d27f562`. This local instruction records adoption. Verification of a particular transformation requires its own evidence.
+
 <!-- m3scale-mop-lock:end -->
 
 ## Priority 0 — M3Scale / Machine-Oriented Programming code-entry invariant (owner-locked 2026-12-06)
@@ -138,6 +143,7 @@ Every change that enters this repository follows owner invariant **SYNEXIA-OWNER
 Existing license, provenance, custody and repository-specific rules stay in force. This pointer is a policy record, not evidence that any code has already been transformed or verified.
 
 <!-- BEGIN SYNEXIA-LDD-INVARIANT-1 -->
+
 ## Owner invariant — LDD: Log-Driven Scaffolding Development (2026-12-24)
 
 LDD is mandatory for new development, repair, atomization and patternization, in addition to existing M3/MOP, recipe-first, consolidation-first and acceptance rules. It applies to human and agent work. A chat prompt, TODO, issue or accepted FAQ is a work input, not evidence of an implemented contract.
@@ -151,10 +157,13 @@ LDD is mandatory for new development, repair, atomization and patternization, in
 7. **Delivery:** keep scoped, additive changes and preserve existing instruction files and contracts. No force-push, rebase or squash of protected append-only development history. Reconcile with the canonical owner before publishing reusable recipes/tools; product repositories receive qualified outputs, not unverified donor code. If shared tools or gates are unavailable, record the limitation and keep work unqualified.
 
 This invariant governs implementation and documentation; it does not supersede stricter safety, privacy, licensing, repository-specific constraints or required approval gates.
+
 <!-- END SYNEXIA-LDD-INVARIANT-1 -->
 
-
 <!-- M3-DCD-LDD-1:2026-12-26 -->
+
 ## M3-DCD-LDD-1 — mandatory all-module donor-first / debug-log development
+
 All bugs, docs, proposals, enhancements, refactors, tests: pinned donor/license/API/fixture discovery before code; reuse > compose > bridge > adapt > fork > implement only typed gap. Apply M3/MOP, FAQDD, SYNEXIA-LDD, CPU-first knowledge compiler/Luhn/Sumy, bounded CpuLLM only for typed residual. Project->module->package->class->method->caller/callee/import drilldown, typed WHAT/HOW/WHY/IN/OUT/EFFECTS/COST/EXAMPLES stubs, safe structured debug logging (trace/span, contract hash, redacted shapes, branch, outcome, time), good/bad trace comparison and first-divergence bug isolation. Logs are evidence not semantic proof. Preserve stricter AGENTS, donor provenance, source/binary/behavior/security/privacy and independent bottom-up diff/lint/compile/tests/runtime gates; NOT_RUN != PASS. Small Maven-first plugins, OpenAPI only for established HTTP, recursive process refinement, source-pinned GitHub and Google Drive deposits; no archives or secrets.
+
 <!-- /M3-DCD-LDD-1:2026-12-26 -->

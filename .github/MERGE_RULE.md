@@ -28,8 +28,8 @@ conflicts alone never justify discarding a compatible contribution.
    - reverts of other work;
    - merges that dropped lines one side added (a 3-way loss check per merge);
    - branches and closed pull requests whose commits never reached the default branch.
-   Restore every genuine loss by this same rule, in a commit that names the commit or pull request that lost
-   it. Record deliberate removals, with their reason, in the same commit.
+     Restore every genuine loss by this same rule, in a commit that names the commit or pull request that lost
+     it. Record deliberate removals, with their reason, in the same commit.
 8. **All the way back, then record the last check.**
    Traverse every reachable root and merge parent across all branch/tag snapshots and all PR states.
    Append an honest UTC checkpoint to `.github/HISTORY_AUDIT.tsv`, preserving its nine-column schema and earlier rows.
@@ -95,6 +95,7 @@ conflicts alone never justify discarding a compatible contribution.
     executed full-history audit or release certification.
 
 Legal reference documents:
+
 - https://www.apache.org/licenses/LICENSE-2.0.html
 - https://www.copyright.gov/circs/circ31.pdf
 
