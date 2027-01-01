@@ -1,5 +1,5 @@
 import { clsx } from "clsx"
-import NextImage from "next/image"
+import NextImage from "@/lib/image"
 
 import { Button } from "../../../_design-system/button"
 import { GET_TICKETS_LINK } from "../../links"
@@ -44,7 +44,7 @@ export function RegisterToday({ className }: RegisterTodayProps) {
             disabled
             className="opacity-55"
             variant="secondary"
-            href="#sponsors"
+            href="/conf/2025/#sponsors"
           >
             Sponsor Sales Closed
           </Button>

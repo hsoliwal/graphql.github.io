@@ -1,5 +1,5 @@
 import { clsx } from "clsx"
-import NextImage from "next/image"
+import NextImage from "@/lib/image"
 
 import { Button } from "../../../_design-system/button"
 import { GET_TICKETS_LINK } from "../../links"
@@ -40,7 +40,7 @@ export function RegisterToday({ className }: RegisterTodayProps) {
           <Button href={GET_TICKETS_LINK} className="opacity-55" disabled>
             Sold out
           </Button>
-          <Button variant="secondary" href="#sponsors">
+          <Button variant="secondary" href="/conf/2026/#sponsors">
             Explore sponsorship
           </Button>
         </div>

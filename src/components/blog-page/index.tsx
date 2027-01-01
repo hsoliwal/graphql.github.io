@@ -1,4 +1,4 @@
-import NextLink from "next/link"
+import NextLink from "@/lib/link"
 import clsx from "clsx"
 
 import { Tag } from "@/app/conf/_design-system/tag"
@@ -12,8 +12,9 @@ import { BlogMdxContent } from "./mdx-types"
 import { FeaturedBlogPosts } from "./featured-blog-posts"
 import { tagColors } from "@/app/conf/_design-system/tag-colors"
 import { blogCategories } from "./blog-categories"
+import blurBeanUrl from "./blur-bean.webp?url"
 
-const mask = `url(${new URL("./blur-bean.webp", import.meta.url).href})`
+const mask = `url(${blurBeanUrl})`
 
 export interface BlogPageProps {
   tags: Record<string, number>
@@ -119,6 +120,9 @@ function Stripes({ className }: { className?: string }) {
         WebkitMaskImage: mask,
         maskPosition: "center",
         WebkitMaskPosition: "center",
+        // The mask file is stored small; draw it at its original size.
+        maskSize: "2284px 808px",
+        WebkitMaskSize: "2284px 808px",
         maskRepeat: "no-repeat",
         WebkitMaskRepeat: "no-repeat",
       }}
