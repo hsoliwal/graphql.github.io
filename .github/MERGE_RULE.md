@@ -28,6 +28,8 @@ conflicts alone never justify discarding a compatible contribution.
    - reverts of other work;
    - merges that dropped lines one side added (a 3-way loss check per merge);
    - branches and closed pull requests whose commits never reached the default branch.
+   Restore every genuine loss by this same rule, in a commit that names the commit or pull request that lost
+   it. Record deliberate removals, with their reason, in the same commit.
      Restore every genuine loss by this same rule, in a commit that names the commit or pull request that lost
      it. Record deliberate removals, with their reason, in the same commit.
 8. **All the way back, then record the last check.**
